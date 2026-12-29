@@ -1,0 +1,8 @@
+
+Messages for api MACHINE_CHNG_4
+Messages for machine "2" at bus 15 [BUS2_WG     69.000]:   (002542)
+ Info: Machine is no longer treated as a non-conventional (renewable & infeed type) machine   (002554)
+
+Messages for api MACHINE_CHNG_4
+Messages for machine "2" at bus 17 [BUS3_WG     69.000]:   (002542)
+ Info: Machine is no longer treated as a non-conventional (renewable & infeed type) machine   (002554)

@@ -1,0 +1,125 @@
+{
+  "source_sha256": "978fee801af5507398bf2f77af43a65c8202a84ec4be8131b87d2af652141a3f",
+  "changes": [
+    {
+      "section": "bus",
+      "bus": 1,
+      "field": "VM",
+      "old": 0.92185,
+      "new": 0.98
+    },
+    {
+      "section": "bus",
+      "bus": 2,
+      "field": "VM",
+      "old": 0.93721,
+      "new": 0.989998
+    },
+    {
+      "section": "bus",
+      "bus": 3,
+      "field": "VM",
+      "old": 0.95238,
+      "new": 0.9993704
+    },
+    {
+      "section": "bus",
+      "bus": 4,
+      "field": "VM",
+      "old": 0.94806,
+      "new": 0.9938561
+    },
+    {
+      "section": "bus",
+      "bus": 5,
+      "field": "VM",
+      "old": 0.94533,
+      "new": 0.9922722
+    },
+    {
+      "section": "bus",
+      "bus": 6,
+      "field": "VM",
+      "old": 0.9583,
+      "new": 0.99
+    },
+    {
+      "section": "bus",
+      "bus": 7,
+      "field": "VM",
+      "old": 0.96078,
+      "new": 0.9942592
+    },
+    {
+      "section": "bus",
+      "bus": 8,
+      "field": "VM",
+      "old": 0.96645,
+      "new": 0.985
+    },
+    {
+      "section": "bus",
+      "bus": 9,
+      "field": "VM",
+      "old": 0.96392,
+      "new": 1.0002542
+    },
+    {
+      "section": "bus",
+      "bus": 10,
+      "field": "VM",
+      "old": 0.96294,
+      "new": 0.998457
+    },
+    {
+      "section": "bus",
+      "bus": 11,
+      "field": "VM",
+      "old": 0.96086,
+      "new": 0.9945004
+    },
+    {
+      "section": "bus",
+      "bus": 12,
+      "field": "VM",
+      "old": 0.95888,
+      "new": 0.9916539
+    },
+    {
+      "section": "bus",
+      "bus": 13,
+      "field": "VM",
+      "old": 0.95971,
+      "new": 0.9934771
+    },
+    {
+      "section": "bus",
+      "bus": 14,
+      "field": "VM",
+      "old": 0.9641,
+      "new": 1.0048653
+    },
+    {
+      "section": "generator",
+      "bus": 1,
+      "field": "VS",
+      "old": 0.92185,
+      "new": 0.98
+    },
+    {
+      "section": "generator",
+      "bus": 6,
+      "field": "VS",
+      "old": 0.9583,
+      "new": 0.99
+    },
+    {
+      "section": "generator",
+      "bus": 8,
+      "field": "VS",
+      "old": 0.96645,
+      "new": 0.985
+    }
+  ],
+  "note": "PQ-bus VM values are offline initial guesses, not enforced setpoints. PG/QG/VA retained from source until PSS/E solves."
+}

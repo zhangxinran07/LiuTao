@@ -1,0 +1,32 @@
+{
+  "purpose": "60Hz operating-point adaptation, not PDF rated-point reproduction",
+  "original_case_sha256": {
+    "original_4_7.raw": "978fee801af5507398bf2f77af43a65c8202a84ec4be8131b87d2af652141a3f",
+    "original_4_7_1.dyr": "919d4e3ba8de4476389e73e1a854f718fdc0f234adc18875a0c11f02ff41631a"
+  },
+  "sources": {
+    "machine_and_map": "User PDF 11111.pdf chapter 2",
+    "psse_api": "User Docs.zip / DOCS/API.pdf 35.5.0",
+    "network_interfaces": "User POM35.5; previous user-side source compile/link/load successful"
+  },
+  "assumptions": [
+    "12.5 m/s constant wind",
+    "gear 25 inferred",
+    "B=0",
+    "60Hz/720rpm operation",
+    "equivalent capacity coefficient is not physical unit count",
+    "ideal fixed terminal voltage ratio fitted to solved operating point"
+  ],
+  "verified_here": [
+    "independent numerical checks",
+    "Fortran syntax without SDK include",
+    "Python syntax"
+  ],
+  "not_verified_here": [
+    "new Intel compilation",
+    "new DLL load",
+    "actual PSSE power flow/init/run"
+  ],
+  "revision": "fix1",
+  "fix": "apparent-power-scaled initial PQ validation, optional residual diagnostics; capture invalid samples"
+}

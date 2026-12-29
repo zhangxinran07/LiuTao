@@ -1,0 +1,142 @@
+
+ 08/19/93 UW ARCHIVE           100.0  1962 W
+ IEEE 14 BUS TEST CASE
+
+The Saved Case in file D:\WTPMSG35_60Hz\case60_solved.sav was saved on THU, NOV 26 2026  17:11
+Library added:D:\WTPMSG35_60Hz\WTBTB60_35\dsusr_35.dll
+Out of file data--switch to terminal input mode
+
+Generator models use:
+ CONS         1-    132
+ STATES       1-     36
+ VARS         1-     71
+ ICONS        1-     12
+
+Stabilizer models use:
+ CONS       133-    183
+ STATES      37-     84
+ VARS        72-     83
+ ICONS       13-     30
+
+Excitation System models use:
+ CONS       184-    231
+ STATES      85-     99
+ VARS        84-     86
+
+Turbine Governor models use:
+ CONS       232-    264
+ STATES     100-    114
+ VARS        87-     89
+
+VSC DC Line models use:
+ CONS       265-    320
+ STATES     115-    130
+ VARS        90-    181
+ ICONS       31-     38
+
+
+SUMMARY OF MODELS READ:
+
+GENS:  GENTPJ1
+          3
+
+STABS: PSS2A
+          3
+
+EXSYS: IEEEX1
+          3
+
+GOVS:  IEESGO
+          3
+
+VSCDC: VSCDCT
+          2
+
+USER:  USRMDL
+          2
+
+NEXT AVAILABLE ADDRESSES ARE:
+    CON   STATE     VAR    ICON
+    321     131     182      39
+
+Compile models not supplied by PSSE and create user dll
+
+Generator conversion completed using ZSORCE
+
+11 loads converted during this step
+
+11 of 11 loads converted
+Diagonals = 18   Off-diagonals = 30   Maximum size = 46
+
+18 diagonal and 30 off-diagonal elements
+
+ITER DELTAV/TOL X----------- AT BUS -----------X  REAL(DELTAV)  IMAG(DELTAV)
+   1     0.005       6     [BUS6        138.00]    0.4773E-07   -0.3261E-08
+
+Reached tolerance in 1 iterations
+
+Largest mismatch:      0.00 MW     -0.00 Mvar      0.00 MVA at bus 1 [BUS1        69.000]
+System total absolute mismatch:                    0.00 MVA
+
+There are no Plot Channels for deletion
+
+CHANNEL    1 WITH IDENTIFIER "B15_VALID" ADDED
+
+CHANNEL    2 WITH IDENTIFIER "B15_ERROR" ADDED
+
+CHANNEL    3 WITH IDENTIFIER "B15_P_MW" ADDED
+
+CHANNEL    4 WITH IDENTIFIER "B15_Q_MVAR" ADDED
+
+CHANNEL    5 WITH IDENTIFIER "B15_VPU" ADDED
+
+CHANNEL    6 WITH IDENTIFIER "B15_RESIDUAL_W" ADDED
+
+CHANNEL    7 WITH IDENTIFIER "B15_OMEGA_RAD_S" ADDED
+
+CHANNEL    8 WITH IDENTIFIER "B15_VDC" ADDED
+
+CHANNEL    9 WITH IDENTIFIER "B17_VALID" ADDED
+
+CHANNEL   10 WITH IDENTIFIER "B17_ERROR" ADDED
+
+CHANNEL   11 WITH IDENTIFIER "B17_P_MW" ADDED
+
+CHANNEL   12 WITH IDENTIFIER "B17_Q_MVAR" ADDED
+
+CHANNEL   13 WITH IDENTIFIER "B17_VPU" ADDED
+
+CHANNEL   14 WITH IDENTIFIER "B17_RESIDUAL_W" ADDED
+
+CHANNEL   15 WITH IDENTIFIER "B17_OMEGA_RAD_S" ADDED
+
+CHANNEL   16 WITH IDENTIFIER "B17_VDC" ADDED
+
+18 diagonal and 30 off-diagonal elements
+  1  0.25E-01     18     [BUS18       69.000]    -0.1092E-09    -0.2252E-09
+No active table model for Switched Shunt "1 " at bus "     9     [BUS9        138.00]" -- check this before continuing with the simulation
+No active table model for Switched Shunt "1 " at bus "    14     [BUS14       138.00]" -- check this before continuing with the simulation
+TBTB60 init bus       15 TErr[Nm], Pe[MW], om_m[rad/s], T_drive[Nm]:    2.273736754E-13    8.920476888E-01    6.919874432E+02    1.286802636E+03
+TBTB60 init bus       17 TErr[Nm], Pe[MW], om_m[rad/s], T_drive[Nm]:    2.273736754E-13    8.920476888E-01    6.919874432E+02    1.286802636E+03
+
+    PTI INTERACTIVE POWER SYSTEM SIMULATOR--PSS(R)E     TUE, DEC 22 2026  19:54
+ 08/19/93 UW ARCHIVE           100.0  1962 W
+ IEEE 14 BUS TEST CASE
+
+INITIAL CONDITION LOAD FLOW USED 1 ITERATIONS
+
+----------------------------- MACHINE INITIAL CONDITIONS -----------------------------
+  BUS#-SCT X-- NAME --X BASKV ID  ETERM   EFD    POWER    VARS   P.F.  ANGLE   ID     IQ
+     1     BUS1        69.000 1  0.9800 0.9275    1.06  -21.94 0.0484   0.37-0.0699 0.0038
+     6     BUS6        138.00 1  0.9900 1.0890    0.00    0.15 0.0000  -0.19 0.0051-0.0000
+     8     BUS8        69.000 1  0.9850 0.9503    0.00   -1.87 0.0000  -0.24-0.0632 0.0000
+    15     BUS2_WG     69.000 2  0.9900 0.0000    0.89    0.00 1.0000   0.00 0.0001 0.0164
+    17     BUS3_WG     69.000 2  0.9900 0.0000    0.89    0.00 1.0000   0.00 0.0001 0.0180
+  1  0.62          8     [BUS8        69.000]    -0.6156E-08     0.1737E-11
+
+ INITIAL CONDITIONS SUSPECT:
+     I   DSTATE(I)    STATE(I)     MODEL             STATE     BUS#-SCT X-- NAME --X BASKV  ID
+     27    1.0000       0.0000     WTBTB60            K+8        15     BUS2_WG     69.000  2
+     36    1.0000       0.0000     WTBTB60            K+8        17     BUS3_WG     69.000  2
+
+Channel output file is "D:\WTPMSG35_60Hz\WTBTB60_35\init_uqgoc0_0\btb_init.out"

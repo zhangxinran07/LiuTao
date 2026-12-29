@@ -1,0 +1,835 @@
+Library added:D:\WTPMSG35_60Hz\WTPMSG60.dll
+
+Reading IC, SBASE, REV, XFRRAT, NXFRAT, BASFRQ...
+
+Reading two line case heading...
+
+Reading system-wide data...
+
+Reading bus data...
+
+Reading load data...
+
+Reading fixed bus shunt data...
+
+Reading generator data...
+
+Reading non-transformer branch data...
+
+Messages for circuit "2" from 3 [BUS3        69.000] to 14 [BUS14       138.00]:   (000510)
+ Warn: Non-transformer branch connects buses with different base voltages   (000526)
+
+Messages for circuit "1" from 4 [BUS4        69.000] to 7 [BUS7        138.00]:   (000510)
+ Warn: Non-transformer branch connects buses with different base voltages   (000526)
+
+Messages for circuit "1" from 4 [BUS4        69.000] to 9 [BUS9        138.00]:   (000510)
+ Warn: Non-transformer branch connects buses with different base voltages   (000526)
+
+Messages for circuit "1" from 5 [BUS5        69.000] to 6 [BUS6        138.00]:   (000510)
+ Warn: Non-transformer branch connects buses with different base voltages   (000526)
+
+Messages for circuit "1" from 7 [BUS7        138.00] to 8 [BUS8        69.000]:   (000510)
+ Warn: Non-transformer branch connects buses with different base voltages   (000526)
+
+Reading system switching device data...
+
+Reading transformer data...
+
+Reading area interchange data...
+
+Reading two-terminal dc line data...
+
+Reading VSC dc line data...
+
+Reading transformer impedance correction data...
+
+Reading multi-terminal dc line data...
+
+Reading multi-section line data...
+
+Reading zone name data...
+
+Reading inter-area transfer data...
+
+Reading owner name data...
+
+Reading FACTS device data...
+
+Reading switched shunt data...
+
+Reading GNE device data...
+
+Reading induction machine data...
+
+Reading substation data...
+
+Power flow data changed for machine "2" at bus 15 [BUS2_WG     69.000]:
+X--ORIGINAL--X  X-NEW VALUE--X  DATA ITEM
+         1               0      WMOD
+MOD classification warning at bus5 verify the value and inspect progress log
+
+Power flow data changed for machine "2" at bus 17 [BUS3_WG     69.000]:
+X--ORIGINAL--X  X-NEW VALUE--X  DATA ITEM
+         1               0      WMOD
+MOD classification warning at bus7 verify the value and inspect progress log
+
+Ordering network...
+Diagonals = 15   Off-diagonals = 26   Maximum size = 38
+
+ERROR: Control to a voltage band by a continuous mode switched shunt is invalid
+       Using continuous control to a setpoint for switched shunt "1" at bus 9 [BUS9        138.00]
+
+ERROR: Control to a voltage band by a continuous mode switched shunt is invalid
+       Using continuous control to a setpoint for switched shunt "1" at bus 14 [BUS14       138.00]
+
+ ITER       DELTAP      BUS         DELTAQ      BUS        DELTA/V/      BUS       DELTAANG      BUS
+  0         0.0241(      4     )    0.0086(      4     )
+                                                            0.04057(     14     )   0.01569(     14     )
+  1         0.0010(      2     )    0.1668(      9     )
+                                                            0.03072(     14     )   0.00875(     14     )
+  2         0.0006(     14     )    0.0049(     14     )
+                                                            0.00089(     14     )   0.00038(      6     )
+  3         0.0000(     14     )    0.0000(     14     )
+                                                            0.00000(     14     )   0.00000(     12     )
+  4         0.0000(     14     )    0.0000(     14     )
+
+
+Reached tolerance in 4 iterations
+
+Largest mismatch:      0.00 MW      0.00 Mvar      0.00 MVA at bus 5 [BUS5        69.000]
+System total absolute mismatch:                    0.00 MVA
+
+SWING BUS SUMMARY:
+  BUS#-SCT X-- NAME --X BASKV      PGEN     PMAX    PMIN      QGEN     QMAX    QMIN
+     1     BUS1        69.000       1.1*   300.0    50.0     -21.9    100.0   -50.0
+    15     BUS2_WG     69.000       0.9*    50.0    10.0       0.0     25.9   -25.9
+    17     BUS3_WG     69.000       0.9*    50.0    10.0       0.0     23.5   -23.5
+
+Power flow data changed for machine "2" at bus 15 [BUS2_WG     69.000]:
+X--ORIGINAL--X  X-NEW VALUE--X  DATA ITEM
+   0.00000        0.496213      ZR
+  0.280000         4.67670      ZX
+US5olved P/Q MW/Mvar.8920475840568542.0002322252548765391apacity factor41.9080657781569
+
+Power flow data changed for machine "2" at bus 17 [BUS3_WG     69.000]:
+X--ORIGINAL--X  X-NEW VALUE--X  DATA ITEM
+   0.00000        0.516629      ZR
+  0.340000         4.86911      ZX
+US7olved P/Q MW/Mvar.8920475840568542.0002322252548765391apacity factor25.8843869348281
+
+Case saved in file D:\WTPMSG35_60Hz\case60_solved.sav on THU, NOV 26 2026  17:11
+Out of file data--switch to terminal input mode
+
+Generator models use:
+ CONS         1-     70
+ STATES       1-     22
+ VARS         1-     37
+ ICONS        1-      4
+
+Stabilizer models use:
+ CONS        71-    121
+ STATES      23-     70
+ VARS        38-     49
+ ICONS        5-     22
+
+Excitation System models use:
+ CONS       122-    169
+ STATES      71-     85
+ VARS        50-     52
+
+Turbine Governor models use:
+ CONS       170-    202
+ STATES      86-    100
+ VARS        53-     55
+
+VSC DC Line models use:
+ CONS       203-    258
+ STATES     101-    116
+ VARS        56-    147
+ ICONS       23-     30
+
+
+SUMMARY OF MODELS READ:
+
+GENS:  GENTPJ1
+          3
+
+STABS: PSS2A
+          3
+
+EXSYS: IEEEX1
+          3
+
+GOVS:  IEESGO
+          3
+
+VSCDC: VSCDCT
+          2
+
+USER:  USRMDL
+          2
+
+NEXT AVAILABLE ADDRESSES ARE:
+    CON   STATE     VAR    ICON
+    259     117     148      31
+
+Compile models not supplied by PSSE and create user dll
+
+Generator conversion completed using ZSORCE
+
+11 loads converted during this step
+
+11 of 11 loads converted
+Diagonals = 18   Off-diagonals = 30   Maximum size = 46
+
+18 diagonal and 30 off-diagonal elements
+
+ITER DELTAV/TOL X----------- AT BUS -----------X  REAL(DELTAV)  IMAG(DELTAV)
+   1     0.005       6     [BUS6        138.00]    0.4773E-07   -0.3261E-08
+
+Reached tolerance in 1 iterations
+
+Largest mismatch:      0.00 MW     -0.00 Mvar      0.00 MVA at bus 1 [BUS1        69.000]
+System total absolute mismatch:                    0.00 MVA
+
+There are no Plot Channels for deletion
+
+CHANNEL    1 WITH IDENTIFIER "B15_VALID" ADDED
+
+CHANNEL    2 WITH IDENTIFIER "B15_ERROR" ADDED
+
+CHANNEL    3 WITH IDENTIFIER "B15_P_MW" ADDED
+
+CHANNEL    4 WITH IDENTIFIER "B15_Q_MVAR" ADDED
+
+CHANNEL    5 WITH IDENTIFIER "B15_AERO_S" ADDED
+
+CHANNEL    6 WITH IDENTIFIER "B15_F_HZ" ADDED
+
+CHANNEL    7 WITH IDENTIFIER "B15_OMEGA_RADPS" ADDED
+
+CHANNEL    8 WITH IDENTIFIER "B15_VPU" ADDED
+
+CHANNEL    9 WITH IDENTIFIER "B17_VALID" ADDED
+
+CHANNEL   10 WITH IDENTIFIER "B17_ERROR" ADDED
+
+CHANNEL   11 WITH IDENTIFIER "B17_P_MW" ADDED
+
+CHANNEL   12 WITH IDENTIFIER "B17_Q_MVAR" ADDED
+
+CHANNEL   13 WITH IDENTIFIER "B17_AERO_S" ADDED
+
+CHANNEL   14 WITH IDENTIFIER "B17_F_HZ" ADDED
+
+CHANNEL   15 WITH IDENTIFIER "B17_OMEGA_RADPS" ADDED
+
+CHANNEL   16 WITH IDENTIFIER "B17_VPU" ADDED
+
+18 diagonal and 30 off-diagonal elements
+  1  0.25E-01     18     [BUS18       69.000]    -0.1092E-09    -0.2252E-09
+No active table model for Switched Shunt "1 " at bus "     9     [BUS9        138.00]" -- check this before continuing with the simulation
+No active table model for Switched Shunt "1 " at bus "    14     [BUS14       138.00]" -- check this before continuing with the simulation
+TPMSG60 init bus       15 emfErr[V], PErr[W], QErr[var], TErr[Nm], PQtolerance[VA]:   -1.880540326E-06    4.731718275E-05    2.566529326E-04   -1.288539712E-06    9.470644661E-03
+TPMSG60 init bus       17 emfErr[V], PErr[W], QErr[var], TErr[Nm], PQtolerance[VA]:    3.148438776E-06   -8.375366178E-05   -4.279042480E-04    3.867307061E-07    1.080112028E-02
+
+    PTI INTERACTIVE POWER SYSTEM SIMULATOR--PSS(R)E     THU, NOV 26 2026  17:11
+ 08/19/93 UW ARCHIVE           100.0  1962 W
+ IEEE 14 BUS TEST CASE
+
+INITIAL CONDITION LOAD FLOW USED 1 ITERATIONS
+
+----------------------------- MACHINE INITIAL CONDITIONS -----------------------------
+  BUS#-SCT X-- NAME --X BASKV ID  ETERM   EFD    POWER    VARS   P.F.  ANGLE   ID     IQ
+     1     BUS1        69.000 1  0.9800 0.9275    1.06  -21.94 0.0484   0.37-0.0699 0.0038
+     6     BUS6        138.00 1  0.9900 1.0890    0.00    0.15 0.0000  -0.19 0.0051-0.0000
+     8     BUS8        69.000 1  0.9850 0.9503    0.00   -1.87 0.0000  -0.24-0.0632 0.0000
+    15     BUS2_WG     69.000 2  0.9900 0.0000    0.89    0.00 1.0000******* 0.0153-0.0059
+    17     BUS3_WG     69.000 2  0.9900 0.0000    0.89    0.00 1.0000******* 0.0098-0.0152
+  1  0.62          8     [BUS8        69.000]    -0.6156E-08     0.1737E-11
+
+INITIAL CONDITIONS CHECK O.K.
+
+Channel output file is "D:\WTPMSG35_60Hz\case60_no_disturbance.out"
+nitialUS5'valid': 1.0, 'error': 0.0, 'P_MW': 0.8920475840568542, 'Q_Mvar': 0.00023251783568412066, 'omega_radps': 75.39822387695312, 'aero_s': 2.303999900817871, 'frequency_Hz': 60.0}
+nitialUS7'valid': 1.0, 'error': 0.0, 'P_MW': 0.8920478224754333, 'Q_Mvar': 0.00023184805468190461, 'omega_radps': 75.39822387695312, 'aero_s': 2.303999900817871, 'frequency_Hz': 60.0}
+
+Channel output file is "D:\WTPMSG35_60Hz\case60_no_disturbance.out"
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+-0.0002   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32515E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.31852E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+
+ 0.0098   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.0100   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+unUS5'valid': 1.0, 'error': 0.0, 'P_MW': 0.8920477032661438, 'Q_Mvar': 0.00023248803336173296, 'omega_radps': 75.39822387695312, 'aero_s': 2.303999900817871, 'frequency_Hz': 60.0}
+unUS7'valid': 1.0, 'error': 0.0, 'P_MW': 0.8920475840568542, 'Q_Mvar': 0.00023249864170793444, 'omega_radps': 75.39822387695312, 'aero_s': 2.303999900817871, 'frequency_Hz': 60.0}
+
+Channel output file is "D:\WTPMSG35_60Hz\case60_no_disturbance.out"
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+ 0.0100   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32488E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.32499E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+
+ 0.0200   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.0300   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.0400   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.0500   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+ 0.0600   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32488E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.32499E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+
+ 0.0700   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.0800   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.0900   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.1000   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+unUS5'valid': 1.0, 'error': 0.0, 'P_MW': 0.8920477032661438, 'Q_Mvar': 0.00023248803336173296, 'omega_radps': 75.39822387695312, 'aero_s': 2.303999900817871, 'frequency_Hz': 60.0}
+unUS7'valid': 1.0, 'error': 0.0, 'P_MW': 0.8920475840568542, 'Q_Mvar': 0.00023249864170793444, 'omega_radps': 75.39822387695312, 'aero_s': 2.303999900817871, 'frequency_Hz': 60.0}
+
+Channel output file is "D:\WTPMSG35_60Hz\case60_no_disturbance.out"
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+ 0.1000   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32488E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.32499E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+
+ 0.1100   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.1200   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.1300   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.1400   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+ 0.1500   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32488E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.32499E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+
+ 0.1600   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.1700   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.1800   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.1900   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+ 0.2000   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32488E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.32499E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+
+ 0.2100   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.2200   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.2300   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.2400   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+ 0.2500   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32488E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.32499E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+
+ 0.2600   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.2700   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.2800   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.2900   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+ 0.3000   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32488E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.32499E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+
+ 0.3100   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.3200   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.3300   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.3400   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+ 0.3500   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32488E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.32499E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+
+ 0.3600   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.3700   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.3800   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.3900   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+ 0.4000   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32488E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.32499E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+
+ 0.4100   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.4200   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.4300   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.4400   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+ 0.4500   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32488E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.32499E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+
+ 0.4600   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.4700   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.4800   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.4900   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+ 0.5000   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32488E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.32499E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+
+ 0.5001   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+unUS5'valid': 1.0, 'error': 0.0, 'P_MW': 0.8920477032661438, 'Q_Mvar': 0.00023248803336173296, 'omega_radps': 75.39822387695312, 'aero_s': 2.303999900817871, 'frequency_Hz': 60.0}
+unUS7'valid': 1.0, 'error': 0.0, 'P_MW': 0.8920475840568542, 'Q_Mvar': 0.00023249864170793444, 'omega_radps': 75.39822387695312, 'aero_s': 2.303999900817871, 'frequency_Hz': 60.0}
+
+Channel output file is "D:\WTPMSG35_60Hz\case60_no_disturbance.out"
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+ 0.5001   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32488E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.32499E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+
+ 0.5101   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.5201   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.5301   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.5401   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+ 0.5501   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32488E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.32499E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+
+ 0.5601   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.5701   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.5801   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.5901   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+ 0.6001   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32488E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.32499E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+
+ 0.6101   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.6201   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.6301   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.6401   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+ 0.6501   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32488E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.32499E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+
+ 0.6601   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.6701   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.6801   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.6901   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+ 0.7001   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32488E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.32499E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+
+ 0.7101   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.7201   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.7301   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.7401   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+ 0.7501   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32488E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.32499E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+
+ 0.7601   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.7701   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.7801   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.7901   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+ 0.8001   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32488E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.32499E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+
+ 0.8101   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.8201   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.8301   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.8401   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+ 0.8501   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32488E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.32499E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+
+ 0.8601   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.8701   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.8801   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.8901   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+ 0.9001   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32488E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.32499E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+
+ 0.9101   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.9201   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.9301   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.9401   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+ 0.9501   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32488E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.32499E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+
+ 0.9601   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.9701   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.9802   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+ 0.9902   1.0000       0.0000      0.89205      2.32488E-04   2.3040       60.000
+    7     75.398      0.99000       1.0000       0.0000      0.89205      2.32499E-04
+   13     2.3040       60.000       75.398      0.99000
+
+   TIME X- VALUE --X X--------- IDENTIFIER ---------X X- VALUE --X X--------- IDENTIFIER ---------X
+ 1.0001   1.0000     B15_VALID                          0.0000     B15_ERROR
+    3    0.89205     B15_P_MW                          2.32488E-04 B15_Q_MVAR
+    5     2.3040     B15_AERO_S                         60.000     B15_F_HZ
+    7     75.398     B15_OMEGA_RADPS                   0.99000     B15_VPU
+    9     1.0000     B17_VALID                          0.0000     B17_ERROR
+   11    0.89205     B17_P_MW                          2.32499E-04 B17_Q_MVAR
+   13     2.3040     B17_AERO_S                         60.000     B17_F_HZ
+   15     75.398     B17_OMEGA_RADPS                   0.99000     B17_VPU
+unUS5'valid': 1.0, 'error': 0.0, 'P_MW': 0.8920477032661438, 'Q_Mvar': 0.00023248803336173296, 'omega_radps': 75.39822387695312, 'aero_s': 2.303999900817871, 'frequency_Hz': 60.0}
+unUS7'valid': 1.0, 'error': 0.0, 'P_MW': 0.8920475840568542, 'Q_Mvar': 0.00023249864170793444, 'omega_radps': 75.39822387695312, 'aero_s': 2.303999900817871, 'frequency_Hz': 60.0}
+HECKPOINT PASSED: custom valid flags and endpoint P/speed drift. Inspect full log and full time traces before acceptance.
+esults::\WTPMSG35_60Hz\validation_samples.json:\WTPMSG35_60Hz\case60_no_disturbance.out

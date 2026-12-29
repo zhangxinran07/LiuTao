@@ -1,0 +1,17 @@
+*.sav binary
+*.out binary
+*.dll binary
+*.exe binary
+*.obj binary
+*.mod binary
+*.lib binary
+*.exp binary
+*.f90 text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.raw -text
+*.dyr -text
+*.cmd text eol=crlf
+*.bat text eol=crlf
