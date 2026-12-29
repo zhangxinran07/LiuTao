@@ -2,7 +2,16 @@
 
 请保留整个 `WTPMSG35_50Hz`。所有命令从本目录的 PowerShell 启动。实跑环境为 Windows、PSS/E 35.5.0 x64、Python 3.9 x64，需要动态仿真授权。各次仿真分别在新的临时目录运行，控制台会打印结果路径。若系统临时目录包含 PSS/E 不能识别的字符，可把当前会话的 TEMP、TMP 指到可写的英文目录。
 
-## 主模型 WTBTB61
+## 主模型 WTBTB62
+
+每套 12 风轮，考虑非均匀入流、姿态与共用直流系绳，地面换流器已在自定义模型内部实现。详见[给刘韬的修改说明](WTBTB62_35/HANDOFF.md)、[复验记录和曲线](WTBTB62_35/README.md)。从本目录运行以下命令。
+
+```powershell
+py -3.9 WTBTB62_35/suite.py prepared
+py -3.9 WTBTB62_35/suite.py all
+```
+
+## 对照模型 WTBTB61
 
 ```powershell
 py -3.9 WTBTB61_35/test_physics.py

@@ -1,23 +1,22 @@
 # 刘韬 · 高空风力发电模型 · PSS/E 35.5 · 50 Hz
 
-**[给刘韬的修改说明、复跑步骤和下一轮任务](WTPMSG35_50Hz/WTBTB61_35/HANDOFF.md)**
+**[WTBTB62 给刘韬的修改说明、复跑步骤与下一轮任务](WTPMSG35_50Hz/WTBTB62_35/HANDOFF.md)**
 
-当前仿真统一用 [WTPMSG35_50Hz](WTPMSG35_50Hz)。主模型为 WTBTB61 双交流岛构网试验版。直连永磁机、原始网络、调压潮流和旧模型初始化对照也都使用 50 Hz。
+当前主模型为 [WTBTB62](WTPMSG35_50Hz/WTBTB62_35)。两套多风轮装置分别接入 2、3 号母线。每套有 12 个独立风轮、俯仰和横滚动态、一回直流系绳及地面构网换流器。额外串接的 PSS/E 原生直流已移除。
 
 ## 快速复现
 
-在仓库根目录打开 PowerShell，使用已安装并授权的 PSS/E 35.5 x64 和 Python 3.9 x64。
+在仓库根目录打开 PowerShell，使用已安装并授权的 PSS/E 35.5 x64 和 Python 3.9 x64。保留整个 50 Hz 目录。
 
 ```powershell
-Set-Location .\WTPMSG35_50Hz\WTBTB61_35
-py -3.9 test_physics.py
+Set-Location .\WTPMSG35_50Hz\WTBTB62_35
 py -3.9 suite.py prepared
+py -3.9 suite.py all
 ```
 
-- [50 Hz 总入口与直连机复验](WTPMSG35_50Hz/START_HERE_zh.md)
-- [BTB 控制、参数、重编译](WTPMSG35_50Hz/WTBTB61_35/README.md)
-- [PSS/E 实跑结果](WTPMSG35_50Hz/WTBTB61_35/RESULTS.md) · [18 组数据](WTPMSG35_50Hz/WTBTB61_35/results.csv)
+- [13 组 PSS/E 复验与曲线](WTPMSG35_50Hz/WTBTB62_35/README.md) · [逐站数据](WTPMSG35_50Hz/WTBTB62_35/results.csv) · [参数及通道](WTPMSG35_50Hz/WTBTB62_35/PARAMETERS.md)
+- [50 Hz 总入口及直连 PMSG 对照](WTPMSG35_50Hz/START_HERE_zh.md)
+- [此前 WTBTB61 的双交流岛方案](WTPMSG35_50Hz/WTBTB61_35/HANDOFF.md)及[该版 18 组结果](WTPMSG35_50Hz/WTBTB61_35/RESULTS.md)留作对照，仍保留原生直流。新旧模型的接线、容量及控制分工不同。
+- 原 60 Hz 目录和[历史版本](https://github.com/zhangxinran07/LiuTao/tree/a84abed)仅用于追溯。请勿跨版本混用 SAV、DYR 和 DLL。
 
-17 组通过。旧求解设置下的无功压力对照 `ref_q` 未收敛。小扰动结果不能推断持续功率失配下的孤岛稳定性。
-
-原 60 Hz 目录仅用于历史追溯。[此前的整套说明与版本](https://github.com/zhangxinran07/LiuTao/tree/a84abed) 可供对照。请勿跨目录混配模型库和算例。
+当前结果仅覆盖短时仿真，尚需按实物核实风轮布置、姿态响应、变流器和系绳参数。
