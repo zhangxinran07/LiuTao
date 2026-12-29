@@ -1,0 +1,122 @@
+[
+  {
+    "bus": 15,
+    "q": 0,
+    "P_residual_W": 4.700338683960581e-05,
+    "Q_residual_var": 0.00022942446593177124,
+    "old_Q_tolerance_var": 1e-05,
+    "PQ_tolerance_VA": 0.007760822951149633,
+    "torque_residual_Nm": -1.1295984627679445e-06,
+    "capacity": 1149.3626708984375
+  },
+  {
+    "bus": 15,
+    "q": 0.001,
+    "P_residual_W": 0.00012299109278046672,
+    "Q_residual_var": 0.0006003354237881231,
+    "old_Q_tolerance_var": 1e-05,
+    "PQ_tolerance_VA": 0.007760814640055561,
+    "torque_residual_Nm": -1.7815125055165026e-06,
+    "capacity": 1149.3646240234375
+  },
+  {
+    "bus": 15,
+    "q": -0.001,
+    "P_residual_W": 0.00010901944256147544,
+    "Q_residual_var": 0.0005321141270708818,
+    "old_Q_tolerance_var": 1e-05,
+    "PQ_tolerance_VA": 0.007760840191924133,
+    "torque_residual_Nm": -1.7062092201314272e-06,
+    "capacity": 1149.36083984375
+  },
+  {
+    "bus": 15,
+    "q": 0.01,
+    "P_residual_W": -2.798032596729172e-06,
+    "Q_residual_var": -1.366032468474998e-05,
+    "old_Q_tolerance_var": 8.700320385582375e-05,
+    "PQ_tolerance_VA": 0.007761173798274809,
+    "torque_residual_Nm": -3.8340071739639825e-07,
+    "capacity": 1149.3829345703125
+  },
+  {
+    "bus": 15,
+    "q": -0.01,
+    "P_residual_W": 2.518017458896793e-05,
+    "Q_residual_var": 0.0001228774151247336,
+    "old_Q_tolerance_var": 8.700605916597523e-05,
+    "PQ_tolerance_VA": 0.007761428507956195,
+    "torque_residual_Nm": -9.85498086691905e-07,
+    "capacity": 1149.34521484375
+  },
+  {
+    "bus": 15,
+    "q": 0.0002322252548765391,
+    "P_residual_W": 3.549385473888833e-05,
+    "Q_residual_var": 0.0001732471173456207,
+    "old_Q_tolerance_var": 1e-05,
+    "PQ_tolerance_VA": 0.007760819975835664,
+    "torque_residual_Nm": -4.912971380832687e-07,
+    "capacity": 1149.4244384765625
+  },
+  {
+    "bus": 17,
+    "q": 0,
+    "P_residual_W": 0.00011257847165779822,
+    "Q_residual_var": 0.0005214807353404183,
+    "old_Q_tolerance_var": 1e-05,
+    "PQ_tolerance_VA": 0.008823124613655113,
+    "torque_residual_Nm": -1.8124406846453667e-06,
+    "capacity": 1010.979736328125
+  },
+  {
+    "bus": 17,
+    "q": 0.001,
+    "P_residual_W": 0.00012554105103390611,
+    "Q_residual_var": 0.0005815366755845819,
+    "old_Q_tolerance_var": 1e-05,
+    "PQ_tolerance_VA": 0.008823111514658807,
+    "torque_residual_Nm": -2.5670927250587283e-06,
+    "capacity": 1010.9818725585938
+  },
+  {
+    "bus": 17,
+    "q": -0.001,
+    "P_residual_W": 5.7164695249412034e-05,
+    "Q_residual_var": 0.0002647904931508682,
+    "old_Q_tolerance_var": 1e-05,
+    "PQ_tolerance_VA": 0.00882314933441029,
+    "torque_residual_Nm": -1.634459835031521e-06,
+    "capacity": 1010.9775390625
+  },
+  {
+    "bus": 17,
+    "q": 0.01,
+    "P_residual_W": 4.5260235765454127e-05,
+    "Q_residual_var": 0.00020969314465091315,
+    "old_Q_tolerance_var": 9.891169742407024e-05,
+    "PQ_tolerance_VA": 0.008823478221132131,
+    "torque_residual_Nm": -1.052221062280978e-06,
+    "capacity": 1011.0027465820312
+  },
+  {
+    "bus": 17,
+    "q": -0.01,
+    "P_residual_W": 5.337487675660668e-05,
+    "Q_residual_var": 0.00024719272046347385,
+    "old_Q_tolerance_var": 9.891592534835392e-05,
+    "PQ_tolerance_VA": 0.008823855375693312,
+    "torque_residual_Nm": -1.275900551434006e-06,
+    "capacity": 1010.9595336914062
+  },
+  {
+    "bus": 17,
+    "q": 0.0002322252548765391,
+    "P_residual_W": 6.115092878644646e-05,
+    "Q_residual_var": 0.00028326175164147815,
+    "old_Q_tolerance_var": 1e-05,
+    "PQ_tolerance_VA": 0.008823120781258235,
+    "torque_residual_Nm": -1.3796591851189532e-06,
+    "capacity": 1011.0341186523438
+  }
+]
