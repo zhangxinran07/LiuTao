@@ -2,6 +2,8 @@
 
 ## WTBTB61 双交流岛试验版
 
+**[给刘韬的修改说明、PSS/E 复跑步骤与下一轮任务](WTPMSG35_60Hz/WTBTB61_35/HANDOFF.md)**
+
 [运行说明与控制假设](WTPMSG35_60Hz/WTBTB61_35/README.md) · [PSS/E 35.5 复验结果](WTPMSG35_60Hz/WTBTB61_35/RESULTS.md)
 
 新版单独提供源码、DLL、SAV、DYR 和回归测试。下文为原交付包的说明。
